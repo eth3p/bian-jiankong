@@ -1,0 +1,20 @@
+{
+  "telegraf_bot_token": "8297783831:AAHAAnHGnVDXNknGkzb5TbYNz0aGrksA8v8",
+  "telegraf_chat_id": "1917159140",
+  "monitor_interval_seconds": 60,
+  "monitor_list": [
+    {"symbol": "BTCUSDT", "name": "BTC", "threshold": 1.0, "type": "crypto"},
+    {"symbol": "ETHUSDT", "name": "ETH", "threshold": 1.0, "type": "crypto"},
+    {"symbol": "SOLUSDT", "name": "SOL", "threshold": 1.0, "type": "crypto"},
+    {"symbol": "XAUUSDT", "name": "黄金", "threshold": 0.5, "type": "commodity"},
+    {"symbol": "XAGUSDT", "name": "白银", "threshold": 0.5, "type": "commodity"},
+    {"symbol": "XPTUSDT", "name": "铂金", "threshold": 0.5, "type": "commodity"},
+    {"symbol": "XPDUSDT", "name": "钯金", "threshold": 0.5, "type": "commodity"},
+    {"symbol": "TQQQ.US", "name": "TQQQ", "threshold": 1.0, "type": "stock"},
+    {"symbol": "SPY.US", "name": "SPY", "threshold": 1.0, "type": "stock"},
+    {"symbol": "QQQ.US", "name": "QQQ", "threshold": 1.0, "type": "stock"},
+    {"symbol": "AMD.US", "name": "AMD", "threshold": 1.0, "type": "stock"},
+    {"symbol": "NVDA.US", "name": "NVDA", "threshold": 1.0, "type": "stock"},
+    {"symbol": "META.US", "name": "META", "threshold": 1.0, "type": "stock"}
+  ]
+}
